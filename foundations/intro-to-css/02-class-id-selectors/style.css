@@ -1,1 +1,30 @@
-/* Add CSS Styling */
+.a{
+    background: pink;
+    font-size: 30px;
+    color: black;
+}
+
+.b{
+    background: white;
+    font-size: 36px;
+    color: blue;
+}
+
+.c {
+    background: pink;
+    font-size: 24px;
+    color: black;
+}
+
+.d{
+    background: lightgreen;
+    font-size: 24px;
+    color: black;
+}
+
+.e{
+    background: pink;
+    font-size: 18px;
+    color: black;
+}
+
