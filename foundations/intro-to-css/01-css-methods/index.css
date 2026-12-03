@@ -1,0 +1,17 @@
+.article{
+    background: red;
+    font-size: 30px;
+    color: white;
+}
+
+.text{
+    background: green;
+    font-size: 18px;
+    color: white;
+}
+
+.hello{
+    background: orange;
+    font-size: 18px;
+    color: black;
+}
